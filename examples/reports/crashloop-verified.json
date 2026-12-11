@@ -1,0 +1,10 @@
+{
+  "pod": "misconfigured-worker",
+  "pod_uid": "32a08f83-6a70-42df-8446-659709822767",
+  "waiting_reason": "CrashLoopBackOff",
+  "previous_exit_code": 78,
+  "backoff_event": true,
+  "missing_queue_log": true,
+  "missing_queue_termination_message": true,
+  "finding": "Startup failed because QUEUE_URL is missing. Review the workload configuration before restarting."
+}

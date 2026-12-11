@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:sentinel:classification-context:v1",
+  "title": "SyntheticClassificationContextV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "signal"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "v1"
+    },
+    "signal": {
+      "enum": [
+        "OOMKilled",
+        "CrashLoopBackOff",
+        "ImagePullBackOff",
+        "unknown"
+      ]
+    }
+  }
+}

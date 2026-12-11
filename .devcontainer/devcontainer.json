@@ -1,0 +1,1 @@
+{"name":"Sentinel offline development","build":{"dockerfile":"Dockerfile"},"remoteUser":"sentinel","containerEnv":{"GOTOOLCHAIN":"local"}}
